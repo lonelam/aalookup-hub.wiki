@@ -1,0 +1,36 @@
+<!-- AALookup generated user guide. -->
+## AALookup Wiki
+
+[English guides](https://github.com/lonelam/aalookup-hub/wiki/Home)
+
+- [Look up words without leaving your reading](https://github.com/lonelam/aalookup-hub/wiki/en-reading)
+- [Read games, subtitles and screen text](https://github.com/lonelam/aalookup-hub/wiki/en-screen-text)
+- [Translate a sentence, screen or selection](https://github.com/lonelam/aalookup-hub/wiki/en-translation)
+- [Search deliberately and revisit earlier lookups](https://github.com/lonelam/aalookup-hub/wiki/en-search-history)
+- [Build your dictionary collection](https://github.com/lonelam/aalookup-hub/wiki/en-dictionaries)
+- [Turn encountered words into a word list](https://github.com/lonelam/aalookup-hub/wiki/en-vocabulary)
+- [Review words when they are due](https://github.com/lonelam/aalookup-hub/wiki/en-review)
+- [Work through a word book](https://github.com/lonelam/aalookup-hub/wiki/en-study)
+- [Continue on a phone, tablet or browser](https://github.com/lonelam/aalookup-hub/wiki/en-mobile-web)
+- [Sign in and keep learning in sync](https://github.com/lonelam/aalookup-hub/wiki/en-account-sync)
+- [Start using AALookup](https://github.com/lonelam/aalookup-hub/wiki/en-getting-started)
+- [Make AALookup fit your reading habits](https://github.com/lonelam/aalookup-hub/wiki/en-settings)
+- [Find the cause of a problem](https://github.com/lonelam/aalookup-hub/wiki/en-troubleshooting)
+- [Let a local assistant use AALookup](https://github.com/lonelam/aalookup-hub/wiki/en-agent-access)
+
+[中文指南](https://github.com/lonelam/aalookup-hub/wiki/zh-CN)
+
+- [读网页、论文和电子书时查词](https://github.com/lonelam/aalookup-hub/wiki/zh-CN-reading)
+- [看游戏、字幕和无法选中的文字](https://github.com/lonelam/aalookup-hub/wiki/zh-CN-screen-text)
+- [翻译整句、整屏或选区](https://github.com/lonelam/aalookup-hub/wiki/zh-CN-translation)
+- [主动搜索与回看查询历史](https://github.com/lonelam/aalookup-hub/wiki/zh-CN-search-history)
+- [添加和整理词典](https://github.com/lonelam/aalookup-hub/wiki/zh-CN-dictionaries)
+- [把遇到的词变成自己的生词本](https://github.com/lonelam/aalookup-hub/wiki/zh-CN-vocabulary)
+- [按到期安排复习生词](https://github.com/lonelam/aalookup-hub/wiki/zh-CN-review)
+- [按词书循序学习](https://github.com/lonelam/aalookup-hub/wiki/zh-CN-study)
+- [在手机、平板与网页继续](https://github.com/lonelam/aalookup-hub/wiki/zh-CN-mobile-web)
+- [登录账号并同步学习](https://github.com/lonelam/aalookup-hub/wiki/zh-CN-account-sync)
+- [第一次使用 AALookup](https://github.com/lonelam/aalookup-hub/wiki/zh-CN-getting-started)
+- [按自己的阅读习惯设置](https://github.com/lonelam/aalookup-hub/wiki/zh-CN-settings)
+- [遇到问题时逐项排查](https://github.com/lonelam/aalookup-hub/wiki/zh-CN-troubleshooting)
+- [让本机智能体使用 AALookup](https://github.com/lonelam/aalookup-hub/wiki/zh-CN-agent-access)
